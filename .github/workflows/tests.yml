@@ -16,11 +16,11 @@ jobs:
       fail-fast: false
       matrix:
         os: ["ubuntu-24.04"]
-        php: ["8.4", "8.5"]
+        php: ["8.5", "8.6"]
         database: ["pgsql", "mysql", "sqlite"]
         include:
           - os: "windows-2025"
-            php: 8.4
+            php: 8.5
             database: sqlite
     runs-on: ${{ matrix.os }}
     steps:
@@ -81,7 +81,7 @@ jobs:
     steps:
       - uses: shivammathur/setup-php@v2
         with:
-          php-version: 8.4
+          php-version: 8.5
       - uses: actions/checkout@v7
       - uses: actions/cache@v6
         with:
@@ -97,7 +97,7 @@ jobs:
     steps:
       - uses: shivammathur/setup-php@v2
         with:
-          php-version: 8.4
+          php-version: 8.5
       - uses: actions/checkout@v7
       - uses: actions/cache@v6
         with:
